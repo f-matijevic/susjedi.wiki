@@ -1,8 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Filip Matijević | 13.10.2025 |
-|  0.2 | Napisan opis projektnog zadatka  |Filip Matijević | 25.10.2025           |
-|      |                       |         |            |
+|  0.2 | Napisan opis projektnog zadatka  |Filip Matijević | 25.10.2025.          |
+|  0.3 | Napisani funkcionalni zahtjevi | Filip Matijević |  25.10.2025.          |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
