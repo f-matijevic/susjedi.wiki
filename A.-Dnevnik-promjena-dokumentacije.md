@@ -3,6 +3,8 @@
 |  0.1 | Napravljen predložak  |Filip Matijević | 13.10.2025 |
 |  0.2 | Napisan opis projektnog zadatka  |Filip Matijević | 25.10.2025|
 |  0.3 | Napisani funkcionalni zahtjevi | Filip Matijević |  25.10.2025|
+|  0.4 | Napisani ostali zahtjevi i dionici| Matej Glavaš |  28.10.2025|
+|  0.5 | Dodavanje aktora i njihovih funkcionalnih zahtjeva| Matej Glavaš |  28.10.2025|
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
