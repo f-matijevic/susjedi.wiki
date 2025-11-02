@@ -7,6 +7,7 @@
 |  0.5 | Dodavanje aktora i njihovih funkcionalnih zahtjeva| Matej Glavaš  |  28.10.2025|
 |  0.6 | Napisan opis arhitekture, obrazloženje odabira arhitekture i opisana organizacija sustava| Andro Gabaj |  2.11.2025|
 |  0.7 | dodani grafovi za dinamičko ponašanje aplikacije, dodan graf za dijagram stanja| Andro Gabaj |  2.11.2025|
+|  0.8 | Dodana baza podataka i dijagram baze podataka| Matej Glavaš |  2.11.2025|
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
