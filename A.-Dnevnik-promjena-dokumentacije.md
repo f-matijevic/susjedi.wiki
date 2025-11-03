@@ -10,6 +10,7 @@
 |  0.8 | Dodana baza podataka i dijagram baze podataka| Matej Glavaš |  2.11.2025|
 |  0.9 | Wiki 3. - Opisani obrasci uporabe| Ante Ivančić |  3.11.2025|
 |  0.10 | Wiki 3. - Dodani dijagrami obrazaca uporabe| Ante Ivančić |  3.11.2025|
+| 0.11| Wiki 4. - dodani UML dijagrami aktivnosti| Filip Matijević| 3.11.2025|
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
