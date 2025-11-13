@@ -15,6 +15,7 @@
 | 0.12 | Wiki 3. - Dodani sekvencijski dijagrami| Ante Ivančić | 12.11.2025|
 | 0.13 | Wiki 3. - Opisani sekvencijski dijagrami| Ante Ivančić | 12.11.2025|
 | 0.14 | Dodan dijagram razreda| Matej Glavaš | 12.11.2025|
+| 0.15 | Dodan ER model| Matej Glavaš | 13.11.2025|
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
