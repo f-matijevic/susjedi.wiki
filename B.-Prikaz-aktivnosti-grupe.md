@@ -41,7 +41,7 @@ _**Kontinuirano osvježavanje**_
 | Arhitektura i dizajn sustava | | 8|2 | | | |
 | Baza podataka | | |2 | |2 | |
 | Dijagram razreda | | |1 | | | |
-| Dinamički dijagrami | | |2 | | | |
+| Dinamički dijagrami | |2 | | | | |
 | Dijagram stanja | |2 | | | | |
 | Dijagram aktivnosti | | | | |2 | |
 | Dijagram komponenti | | | | | | |
