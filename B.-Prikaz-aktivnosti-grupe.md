@@ -1,4 +1,3 @@
-TO DO 
 
 # Dnevnik sastajanja
 
@@ -6,18 +5,18 @@ TO DO
 * Datum: 9. listopada 2025.  
 * Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
 * Teme sastanka:  
-* *  Upoznavanje i odabir voditelja  
-* * LOŠE podjela uloga  
-* * BOLJE uspostavljena komunikacija  
+  * Upoznavanje i odabir voditelja  
+  * LOŠE podjela uloga  
+  * BOLJE uspostavljena komunikacija  
 
 ## 2. sastanak
 * Datum: u ovom formatu: 23. listopada 2025.
 * Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević
 * Teme sastanka:  
-* * Podjela uloga za pisanje dokumentacije  
-* * LOŠE dogovor načina komunikacije  
-* * BOLJE podjela uloga za razvoj projekta   
-**poveznica na issue: Oblikovanje arhitekture sustava, planiranje implementacije #7 https://github.com/f-matijevic/susjedi/issues/7  
+  * Podjela uloga za pisanje dokumentacije  
+  * LOŠE dogovor načina komunikacije  
+  * BOLJE podjela uloga za razvoj projekta   
+**poveznica na issue: Oblikovanje arhitekture sustava, planiranje implementacije [#7](https://github.com/f-matijevic/susjedi/issues/7)
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -26,8 +25,6 @@ TO DO
 > TODO: primjer
 
 # Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
 
 |  | Petar Ćurić | Andro Gabaj | Matej Glavaš | Ante Ivančić | Filip Matijević | Jakov Schramadei|
 |------|---|---|---|---|---|---|
@@ -42,7 +39,7 @@ _**Kontinuirano osvježavanje**_
 | Baza podataka | | |2 | |2 | |
 | Dijagram razreda | | |2 | | | |
 | Dinamički dijagrami | |2.5 | | | | |
-| Dijagram stanja | |0.5  || | | |
+| Dijagram stanja | |0.5 | | | | |
 | Dijagram aktivnosti | | | | |2 | |
 | Dijagram komponenti | | | | | | |
 | Korištene tehnologije i alati | | | | | | |
@@ -52,20 +49,20 @@ _**Kontinuirano osvježavanje**_
 | Dnevnik sastajanja | | |0.5 | |0.5 | |
 | Zaključak i budući rad | | | | | | |
 | Popis literature | | | | | | |
-| Izrada aplikacije – dodatne stavke | | | | | | |
-| - DevOps | | | 5| | | 6|
-| - CI/CD | | | 5| | |5 |
-| – izrada početne stranice |6 | | | | | |
-| – izrada baze podataka | | | | |3| |
-| – spajanje s bazom podataka | | |3 | |1 | |
-| – kreacija prijave i registracije | 2| |4| | | |
-| – izrada OAuth2 | | |4 | |2 | |
-| - postavljanje aplikacije na poslužitelj| | |6 | | | |
-| – kreacija mogućnosti dodavanja sastanaka | | |2 | |3 | |
-| – izrada prezentacije | | | | | | | 
+| Izrada aplikacije - dodatne stavke | | | | | | |
+| - izrada početne stranice |6 | | | | | |
+| - izrada baze podataka | | | | |3| |
+| - spajanje s bazom podataka | | |3 | |1 | |
+| - kreacija prijave i registracije | 2| |4| | | |
+| - izrada OAuth2 | | |4 | |2 | |
+| - kreacija mogućnosti dodavanja sastanaka | | |2 | |3 | |
+| - izrada prezentacije | | | | | | |
+| DevOps - dodatne stavke | | | | | | |
+| - arhitektura razmještaja | | | 5| | | 4|
+| - kontinuirana integracija i isporuka | | | 5| | |5 |
+| - postavljanje aplikacije na poslužitelj | | |6 | | | |
 
-
-# Dijagram pregleda promjena 
+# Dijagram pregleda promjena
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
@@ -77,5 +74,3 @@ na stavku Contributors.
 * Zaključno
 * Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
 * Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
-
