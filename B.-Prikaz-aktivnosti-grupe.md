@@ -55,11 +55,11 @@ _**Kontinuirano osvježavanje**_
 | Izrada aplikacije – dodatne stavke | | | | | | |
 | - DevOps | | | 5| | | 6|
 | - CI/CD | | | 5| | |5 |
-| – izrada početne stranice |4 | | | | | |
+| – izrada početne stranice |6 | | | | | |
 | – izrada baze podataka | | | | |3| |
 | – spajanje s bazom podataka | | |3 | |1 | |
 | – kreacija prijave i registracije | 2| |4| | | |
-| – izrada OAuth2 |2 | |4 | |2 | |
+| – izrada OAuth2 | | |4 | |2 | |
 | - postavljanje aplikacije na poslužitelj| | |6 | | | |
 | – kreacija mogućnosti dodavanja sastanaka | | |2 | |3 | |
 | – izrada prezentacije | | | | | | | 
