@@ -53,7 +53,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Ispitivanje programskog rješenja | | | | | | |
 | Dijagram razmještaja | | | | | | |
 | Upute za puštanje u pogon | | | | | | |
-| Dnevnik sastajanja | | |1 | | | |
+| Dnevnik sastajanja | | |0.5 | | | |
 | Zaključak i budući rad | | | | | | |
 | Popis literature | | | | | | |
 | Izrada aplikacije – dodatne stavke | | | | | | |
