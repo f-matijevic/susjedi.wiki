@@ -16,7 +16,7 @@
   * Podjela uloga za pisanje dokumentacije  
   * LOŠE dogovor načina komunikacije  
   * BOLJE podjela uloga za razvoj projekta   
-**poveznica na issue: Oblikovanje arhitekture sustava, planiranje implementacije [#7](https://github.com/f-matijevic/susjedi/issues/7)
+**poveznica na issue**: Oblikovanje arhitekture sustava, planiranje implementacije [#7](https://github.com/f-matijevic/susjedi/issues/7)
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
