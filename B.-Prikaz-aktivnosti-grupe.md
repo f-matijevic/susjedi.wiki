@@ -40,7 +40,8 @@ _**Kontinuirano osvježavanje**_
 | Opis ostalih zahtjeva |1 | |2 | | | |
 | Arhitektura i dizajn sustava | | 8|2 | | | |
 | Baza podataka | | |2 | |2 | |
-| Dijagram razreda | | |2 | | | |
+| Dijagram razreda | | |1 | | | |
+| Dinamički dijagrami | | |2 | | | |
 | Dijagram stanja | |2 | | | | |
 | Dijagram aktivnosti | | | | |2 | |
 | Dijagram komponenti | | | | | | |
