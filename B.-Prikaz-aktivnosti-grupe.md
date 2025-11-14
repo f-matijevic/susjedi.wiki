@@ -52,8 +52,8 @@ _**Kontinuirano osvježavanje**_
 | Zaključak i budući rad | | | | | | |
 | Popis literature | | | | | | |
 | Izrada aplikacije – dodatne stavke | | | | | | |
-| - DevOps | | | 2| | | 6|
-| - CI/CD | | | | | |5 |
+| - DevOps | | | 5| | | 6|
+| - CI/CD | | | 5| | |5 |
 | – izrada početne stranice |4 | | | | | |
 | – izrada baze podataka | | | | |3| |
 | – spajanje s bazom podataka | | |3 | |1 | |
