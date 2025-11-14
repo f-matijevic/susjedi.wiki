@@ -6,21 +6,21 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: 9. listopada 2025. 
-* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei 
-* Teme sastanka: 
-** Upoznavanje i odabir voditelja 
-*** LOŠE podjela uloga 
-*** BOLJE uspostavljena komunikacija 
+* Datum: 9. listopada 2025.  
+* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
+* Teme sastanka:  
+** Upoznavanje i odabir voditelja  
+** LOŠE podjela uloga  
+** BOLJE uspostavljena komunikacija  
 
 2. sastanak
 * Datum: u ovom formatu: 23. listopada 2025.
 * Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević
-* Teme sastanka:
-** Podjela uloga za pisanje dokumentacije
-*** LOŠE dogovor načina komunikacije
-*** BOLJE podjela uloga za razvoj projekta 
-****poveznica na issue: Oblikovanje arhitekture sustava, planiranje implementacije #7 https://github.com/f-matijevic/susjedi/issues/7
+* Teme sastanka:  
+** Podjela uloga za pisanje dokumentacije  
+** LOŠE dogovor načina komunikacije  
+** BOLJE podjela uloga za razvoj projekta   
+**poveznica na issue: Oblikovanje arhitekture sustava, planiranje implementacije #7 https://github.com/f-matijevic/susjedi/issues/7  
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -45,7 +45,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Opis ostalih zahtjeva | | |2 | | | |
 | Arhitektura i dizajn sustava | | | | | | |
 | Baza podataka | | |1 | | | |
-| Dijagram razreda | |1 | | | | |
+| Dijagram razreda | | |1 | | | |
 | Dijagram stanja | | | | | | |
 | Dijagram aktivnosti | | | | | | |
 | Dijagram komponenti | | | | | | |
