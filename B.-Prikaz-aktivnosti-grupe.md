@@ -6,21 +6,21 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+* Datum: 9. listopada 2025. 
+* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei 
+* Teme sastanka: 
+** Upoznavanje i odabir voditelja 
+*** LOŠE podjela uloga 
+*** BOLJE uspostavljena komunikacija 
 
+2. sastanak
+* Datum: u ovom formatu: 23. listopada 2025.
+* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević
+* Teme sastanka:
+** Podjela uloga za pisanje dokumentacije
+*** LOŠE dogovor načina komunikacije
+*** BOLJE podjela uloga za razvoj projekta 
+****poveznica na issue: Oblikovanje arhitekture sustava, planiranje implementacije #7 https://github.com/f-matijevic/susjedi/issues/7
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -34,32 +34,37 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+|  | Petar Ćurić | Andro Gabaj | Matej Glavaš | Ante Ivančić | Filip Matijević | Jakov Schramadei|
+|------|---|---|---|---|---|---|
+| Upravljanje projektom | | | | | | |
+| Opis projektnog zadatka | | | | | | |
+| Funkcionalni zahtjevi | | |1 | | | |
+| Opis pojedinih obrazaca | | | | | | |
+| Dijagram obrazaca | | | | | | |
+| Sekvencijski dijagrami | | | | | | |
+| Opis ostalih zahtjeva | | |2 | | | |
+| Arhitektura i dizajn sustava | | | | | | |
+| Baza podataka | | |1 | | | |
+| Dijagram razreda | |1 | | | | |
+| Dijagram stanja | | | | | | |
+| Dijagram aktivnosti | | | | | | |
+| Dijagram komponenti | | | | | | |
+| Korištene tehnologije i alati | | | | | | |
+| Ispitivanje programskog rješenja | | | | | | |
+| Dijagram razmještaja | | | | | | |
+| Upute za puštanje u pogon | | | | | | |
+| Dnevnik sastajanja | | |1 | | | |
+| Zaključak i budući rad | | | | | | |
+| Popis literature | | | | | | |
+| Izrada aplikacije – dodatne stavke | | | | | | |
+| – izrada početne stranice | | | | | | |
+| – izrada baze podataka | | | | | | |
+| – spajanje s bazom podataka | | |2 | | | |
+| – kreacija prijave i registracije | | |3 | | | |
+| – izrada OAuth2 | | |2 | | | |
+| – kreacija mogućnosti dodavanja sastanaka | | | | | | |
+| – postavljanje web-stranice na poslužitelj| | |4 | | | |
+| – izrada prezentacije | | | | | | | 
 
 
 # Dijagram pregleda promjena 
