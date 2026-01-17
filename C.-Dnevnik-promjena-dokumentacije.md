@@ -16,7 +16,7 @@
 | 0.13 | Wiki 3. - Opisani sekvencijski dijagrami| Ante Ivančić | 12.11.2025|
 | 0.14 | Dodan dijagram razreda| Matej Glavaš | 12.11.2025|
 | 0.15 | Dodan ER model| Matej Glavaš | 13.11.2025|
-
+| 0.16 | Obavljeni i dokumentirano ispitivanje komponenti sustava| Andro Gabaj | 17.1.2026|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
