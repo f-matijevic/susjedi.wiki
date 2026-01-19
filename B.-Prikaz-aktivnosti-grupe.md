@@ -56,6 +56,13 @@
 | - kreacija prijave i registracije | 2| |4| | | |
 | - izrada OAuth2 | | |4 | |2 | |
 | - kreacija mogućnosti dodavanja sastanaka | | |2 | |3 | |
+| - mogućnost promjene zaporke | | |3 | | | |
+| - dodavanje točaka dnevnog reda | | |3 | | | |
+| - objavljivanje sastanaka | | |3 | | | |
+| - mogućnost potvrde prisutnosti na sastanku | | |3 | | | |
+| - sastanak prelazi u stanje OBAVLJEN | | |3 | | | |
+| - dodavanje zaključaka | | |3 | | | |
+| - arhiviranje sastanaka | | |3 | | | |
 | - izrada prezentacije | | | | | | |
 | DevOps - dodatne stavke | | | | | | |
 | - arhitektura razmještaja | | | 5| | | 4|
