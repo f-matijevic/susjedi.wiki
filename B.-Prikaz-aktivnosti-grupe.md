@@ -66,8 +66,8 @@
 | - izrada prezentacije | | | | | | |
 | DevOps - dodatne stavke | | | | | | |
 | - arhitektura razmještaja | | | 5| | | 4|
-| - kontinuirana integracija i isporuka | | | 5| | |5 |
-| - postavljanje aplikacije na poslužitelj | | |6 | | | |
+| - kontinuirana integracija i isporuka | | | 10 | |5 |
+| - postavljanje aplikacije na poslužitelj | | |11 | | | |
 
 # Dijagram pregleda promjena
 
