@@ -18,6 +18,7 @@
 | 0.15 | Dodan ER model| Matej Glavaš | 13.11.2025|
 | 0.16 | Obavljeno i dokumentirano ispitivanje komponenti sustava| Andro Gabaj | 17.1.2026|
 | 0.17 | Upute za puštanje u pogon| Matej Glavaš | 19.1.2026|
+| 0.18 | Obavljena i dokumentirana ispitivanja cjelokupanog sustava| Andro Gabaj | 20.1.2026|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
