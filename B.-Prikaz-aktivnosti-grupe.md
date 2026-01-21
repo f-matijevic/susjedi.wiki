@@ -63,6 +63,7 @@
 | - sastanak prelazi u stanje OBAVLJEN | | |3 | | | |
 | - dodavanje zaključaka | | |3 | | | |
 | - arhiviranje sastanaka | | |3 | | | |
+| - StanBlog integracija | | |5 | | | |
 | - izrada prezentacije | | | | | | |
 | DevOps - dodatne stavke | | | | | | |
 | - arhitektura razmještaja | | | 5| | | 4|
