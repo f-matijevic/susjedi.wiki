@@ -10,7 +10,7 @@
   * BOLJE uspostavljena komunikacija  
 
 ## 2. sastanak
-* Datum: u ovom formatu: 23. listopada 2025.
+* Datum: 23. listopada 2025.
 * Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević
 * Teme sastanka:  
   * Podjela uloga za pisanje dokumentacije  
@@ -18,11 +18,18 @@
   * BOLJE podjela uloga za razvoj projekta   
 **poveznica na issue**: Oblikovanje arhitekture sustava, planiranje implementacije [#7](https://github.com/f-matijevic/susjedi/issues/7)
 
+## 3. sastanak
+* Datum: 15. siječnja 2026.
+* Prisustvovali: A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
+* Teme sastanka:  
+  * Utvrđivanje napravljenih zadataka prije posljednje predaje
+  * LOŠE podjela uloga za razvoj projekta  
+  * BOLJE ostvarivanje ciljeva
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+https://github.com/users/f-matijevic/projects/1   
+
 
 # Tablica aktivnosti
 
@@ -42,10 +49,10 @@
 | Dijagram stanja | |0.5 | | | | |
 | Dijagram aktivnosti | | | | |2 | |
 | Dijagram komponenti | | | | | | |
-| Korištene tehnologije i alati | | | | | | |
+| Korištene tehnologije i alati | | |1 | | | |
 | Ispitivanje programskog rješenja | | | | | | |
 | Dijagram razmještaja | | | | | | |
-| Upute za puštanje u pogon | | | | | | |
+| Upute za puštanje u pogon | | |2 | | | |
 | Dnevnik sastajanja | | |0.5 | |0.5 | |
 | Zaključak i budući rad | | | | | | |
 | Popis literature | | | | | | |
