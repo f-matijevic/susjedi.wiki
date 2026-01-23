@@ -19,7 +19,8 @@
 | 0.16 | Obavljeno i dokumentirano ispitivanje komponenti sustava| Andro Gabaj | 17.1.2026|
 | 0.17 | Upute za puštanje u pogon| Matej Glavaš | 19.1.2026|
 | 0.18 | Obavljena i dokumentirana ispitivanja cjelokupanog sustava| Andro Gabaj | 20.1.2026|
-| 0.19 | Napisano poglavlje 5. Arhitektura komponenata i razmještaja | Filip Matijević | 21.1.2026|
+| 0.19 | Definirane tehnologije za implementaciju aplikacije| Matej Glavaš | 20.1.2026|
+| 0.20 | Napisano poglavlje 5. Arhitektura komponenata i razmještaja | Filip Matijević | 21.1.2026|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
