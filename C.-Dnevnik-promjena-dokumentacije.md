@@ -21,6 +21,7 @@
 | 0.18 | Obavljena i dokumentirana ispitivanja cjelokupanog sustava| Andro Gabaj | 20.1.2026|
 | 0.19 | Definirane tehnologije za implementaciju aplikacije| Matej Glavaš | 20.1.2026|
 | 0.20 | Napisano poglavlje 5. Arhitektura komponenata i razmještaja | Filip Matijević | 21.1.2026|
+| 0.21 | Dodan zaključak | Matej Glavaš | 23.1.2026|
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
