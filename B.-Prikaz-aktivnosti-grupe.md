@@ -79,10 +79,8 @@ https://github.com/users/f-matijevic/projects/1
 
 # Dijagram pregleda promjena
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![opći dijagram aktivnosti](https://github.com/f-matijevic/susjedi/blob/main/docs/img/github-opci.png)  
+![dijagram individualnih aktivnosti](https://github.com/f-matijevic/susjedi/blob/main/docs/img/contributors.png)  
 
 # Kjučni izazovi i rješenja
 
