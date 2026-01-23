@@ -64,16 +64,16 @@ https://github.com/users/f-matijevic/projects/1
 | Dinamički dijagrami | |2.5 | | | | |
 | Dijagram stanja | |0.5 | | | | |
 | Dijagram aktivnosti | | | | |2 | |
-| Dijagram komponenti | | | | | | |
+| Dijagram komponenti | | | | |2 | |
 | Korištene tehnologije i alati | | |1 | | | |
-| Ispitivanje programskog rješenja | | | | | | |
-| Dijagram razmještaja | | | | | | |
+| Ispitivanje programskog rješenja | |8 | | | | |
+| Dijagram razmještaja | | | | |2 | |
 | Upute za puštanje u pogon | | |2 | | | |
 | Dnevnik sastajanja | | |0.5 | |0.5 | |
 | Zaključak i budući rad | | |0.25 | | | |
-| Popis literature | | | | | | |
+| Popis literature | | | | | 0.5| |
 | Izrada aplikacije - dodatne stavke | | | | | | |
-| - izrada početne stranice |6 | | | | | |
+| - izrada početne stranice |6 | | | | 4| |
 | - izrada baze podataka | | | | |3| |
 | - spajanje s bazom podataka | | |3 | |1 | |
 | - kreacija prijave i registracije | 2| |4| | | |
@@ -86,17 +86,17 @@ https://github.com/users/f-matijevic/projects/1
 | - sastanak prelazi u stanje OBAVLJEN | | |3 | | | |
 | - dodavanje zaključaka | | |3 | | | |
 | - arhiviranje sastanaka | | |3 | | | |
-| - StanBlog integracija | | |5 | | | |
+| - StanBlog integracija | | |5 | | 15| |
 | - izrada prezentacije | | | | 10| | |
 | DevOps - dodatne stavke | | | | | | |
-| - arhitektura razmještaja | | | 5| | | 4|
+| - arhitektura razmještaja | | | 5| | 1| 4|
 | - kontinuirana integracija i isporuka | | | 10 | |5 |
 | - postavljanje aplikacije na poslužitelj | | |11 | | | |
 
 # Dijagram pregleda promjena
 
-![opći dijagram aktivnosti](https://github.com/f-matijevic/susjedi/blob/main/docs/img/github-opci.png)  
-![dijagram individualnih aktivnosti](https://github.com/f-matijevic/susjedi/blob/main/docs/img/contributors.png)  
+![opći dijagram aktivnosti](https://raw.githubusercontent.com/f-matijevic/susjedi/main/docs/img/github-opci.png)  
+![dijagram individualnih aktivnosti](https://raw.githubusercontent.com/f-matijevic/susjedi/main/docs/img/contributors.png)  
 
 # Kjučni izazovi i rješenja
 Kao najveći izazov izdvojili bismo organizaciju unutar tima i raspodjelu uloga i poslova.
