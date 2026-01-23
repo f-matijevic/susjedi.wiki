@@ -6,25 +6,41 @@
 * Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
 * Teme sastanka:  
   * Upoznavanje i odabir voditelja  
-  * LOŠE podjela uloga  
-  * BOLJE uspostavljena komunikacija  
+  * LOŠE: podjela uloga  
+  * BOLJE: uspostavljena komunikacija  
 
 ## 2. sastanak
 * Datum: 23. listopada 2025.
 * Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević
 * Teme sastanka:  
   * Podjela uloga za pisanje dokumentacije  
-  * LOŠE dogovor načina komunikacije  
-  * BOLJE podjela uloga za razvoj projekta   
+  * LOŠE: dogovor načina komunikacije  
+  * BOLJE: podjela uloga za razvoj projekta   
 **poveznica na issue**: Oblikovanje arhitekture sustava, planiranje implementacije [#7](https://github.com/f-matijevic/susjedi/issues/7)
 
 ## 3. sastanak
+* Datum: 11. prosinca 2025.
+* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
+* Teme sastanka:  
+  * Osvrt na rezultate prve predaje i razgovor o daljnjim ciljevima
+  * LOŠE: propusti u dokumentaciji
+  * BOLJE: dobra podloga za daljnji razvoj projekta
+
+## 4. sastanak
 * Datum: 15. siječnja 2026.
-* Prisustvovali: A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
+* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei  
 * Teme sastanka:  
   * Utvrđivanje napravljenih zadataka prije posljednje predaje
-  * LOŠE podjela uloga za razvoj projekta  
-  * BOLJE ostvarivanje ciljeva
+  * LOŠE: podjela uloga za razvoj projekta  
+  * BOLJE: ostvarivanje ciljeva
+
+## 5. sastanak
+* Datum: 23. siječnja 2026.
+* Prisustvovali: P. Ćurić, A. Gabaj, M. Glavaš, A. Ivančić, F. Matijević, J. Schramadei
+* Teme sastanka:
+  * Osvrt na završnu inačicu projekta i dogovor o posljednjim prepravcima dokumentacije. Osvrt na period od mjesec dana prije predaje.
+  * LOŠE: razlike između angažmana članova tima, loša raspodjela uloga unutar tima
+  * BOLJE: projekt isporučen na vrijeme s dovoljno vremena za eventualne prepravke
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -83,7 +99,6 @@ https://github.com/users/f-matijevic/projects/1
 ![dijagram individualnih aktivnosti](https://github.com/f-matijevic/susjedi/blob/main/docs/img/contributors.png)  
 
 # Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Kao najveći izazov izdvojili bismo organizaciju unutar tima i raspodjelu uloga i poslova.
+Te smo izazove pokušavali riješiti redovitom komunikacijom međusobno oko daljnih planova i organizacijom posla pomoću Project boarda.
+Trebalo je poraditi i na motivaciji samog tima za uspješnim završavanjem projekta budući da bi time potakli svakog člana individualno da izvršava obaveze na vrijeme. Također, cjepkanje zadataka na Project boardu na manje podzadatke nešto je na što bi u budućim projektnim radovima trebali pripaziti. 
