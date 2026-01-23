@@ -54,7 +54,7 @@ https://github.com/users/f-matijevic/projects/1
 | Dijagram razmještaja | | | | | | |
 | Upute za puštanje u pogon | | |2 | | | |
 | Dnevnik sastajanja | | |0.5 | |0.5 | |
-| Zaključak i budući rad | | | | | | |
+| Zaključak i budući rad | | |0.25 | | | |
 | Popis literature | | | | | | |
 | Izrada aplikacije - dodatne stavke | | | | | | |
 | - izrada početne stranice |6 | | | | | |
