@@ -55,7 +55,7 @@ https://github.com/users/f-matijevic/projects/1
 | Opis projektnog zadatka | | | | | 1| |
 | Funkcionalni zahtjevi | | |1 | | 2| |
 | Opis pojedinih obrazaca | | | |1 | | |
-| Dijagram obrazaca | | | |3 | | |
+| Dijagram obrazaca | | | |4 | | |
 | Sekvencijski dijagrami | | | | 8| | |
 | Opis ostalih zahtjeva |1 | |2 | | | |
 | Arhitektura i dizajn sustava | | 8|2 | | | |
@@ -87,7 +87,7 @@ https://github.com/users/f-matijevic/projects/1
 | - dodavanje zaključaka | | |3 | | | |
 | - arhiviranje sastanaka | | |3 | | | |
 | - StanBlog integracija | | |5 | | | |
-| - izrada prezentacije | | | | | | |
+| - izrada prezentacije | | | | 10| | |
 | DevOps - dodatne stavke | | | | | | |
 | - arhitektura razmještaja | | | 5| | | 4|
 | - kontinuirana integracija i isporuka | | | 10 | |5 |
